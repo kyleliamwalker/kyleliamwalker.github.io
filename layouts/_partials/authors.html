@@ -1,0 +1,3 @@
+{{- /* Authors line with the site owner's name in bold. */ -}}
+{{- $me := "K. L. Walker" -}}
+{{- with .Params.authors }}<span class="authors">{{ replace . $me (printf "<strong>%s</strong>" $me) | safeHTML }}</span>{{ end -}}

@@ -1,0 +1,8 @@
+{{- /* One line in a news list. Items with no write-up are shown without a link. */ -}}
+<li class="news-item">
+  <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 Jan 2006" }}</time>
+  <span class="news-title">
+    {{- if .Content }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ else }}{{ .Title }}{{ end -}}
+  </span>
+  {{- with .Params.location }}<span class="muted">{{ . }}</span>{{ end }}
+</li>

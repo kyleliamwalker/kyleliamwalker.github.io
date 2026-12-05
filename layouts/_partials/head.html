@@ -1,0 +1,25 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{{- $title := cond .IsHome site.Title (printf "%s | %s" .Title site.Title) }}
+<title>{{ $title }}</title>
+{{- $desc := cond .IsHome site.Params.description (.Summary | plainify | strings.TrimSpace | truncate 160) }}
+{{- if not $desc }}{{ $desc = site.Params.description }}{{ end }}
+<meta name="description" content="{{ $desc }}">
+<link rel="canonical" href="{{ .Permalink }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:type" content="{{ cond .IsPage "article" "website" }}">
+{{- with resources.Get site.Params.avatar }}
+  {{- $og := .Process "fill 600x600 Top jpg q85" }}
+  <meta property="og:image" content="{{ $og.Permalink }}">
+  {{- $icon := .Process "fill 64x64 Top png" }}
+  <link rel="icon" type="image/png" href="{{ $icon.RelPermalink }}">
+  {{- $touch := .Process "fill 180x180 Top png" }}
+  <link rel="apple-touch-icon" href="{{ $touch.RelPermalink }}">
+{{- end }}
+{{- $css := resources.Get "css/main.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{- with site.Home.OutputFormats.Get "rss" }}
+<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ site.Title }}">
+{{- end }}

@@ -1,0 +1,12 @@
+{{- /* Images in Markdown: files in assets/images are resized and converted
+       to WebP automatically, so large photos can be dropped in as-is. */ -}}
+{{- $src := .Destination -}}
+{{- $alt := .PlainText -}}
+{{- $res := resources.Get (strings.TrimPrefix "/" $src) -}}
+{{- if and $res (eq $res.MediaType.MainType "image") (in (slice "jpeg" "png" "webp" "gif" "tiff") $res.MediaType.SubType) -}}
+  {{- $img := $res -}}
+  {{- if gt $res.Width 1600 }}{{ $img = $res.Process "resize 1600x webp q80" }}{{ else }}{{ $img = $res.Process "webp q82" }}{{ end -}}
+  <img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $alt }}" loading="lazy" decoding="async">
+{{- else -}}
+  <img src="{{ $src }}" alt="{{ $alt }}" loading="lazy">
+{{- end -}}

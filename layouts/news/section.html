@@ -1,0 +1,9 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+<ul class="news-list">
+  {{- range .Pages.ByDate.Reverse }}
+    {{ partial "news-item.html" . }}
+  {{- end }}
+</ul>
+{{ end }}

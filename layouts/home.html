@@ -1,0 +1,19 @@
+{{ define "main" }}
+<article class="prose">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+</article>
+
+{{- $news := where site.RegularPages "Section" "news" }}
+{{- with $news }}
+<section class="home-news">
+  <h2>Recent news</h2>
+  <ul class="news-list">
+    {{- range first site.Params.homeNewsCount .ByDate.Reverse }}
+      {{ partial "news-item.html" . }}
+    {{- end }}
+  </ul>
+  <p><a class="more" href="{{ "/news/" | relURL }}">All news →</a></p>
+</section>
+{{- end }}
+{{ end }}

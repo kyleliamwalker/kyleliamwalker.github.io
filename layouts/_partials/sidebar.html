@@ -1,0 +1,16 @@
+<aside class="profile" aria-label="About {{ site.Params.name }}">
+  {{- with resources.Get site.Params.avatar }}
+    {{- $img := .Process "fill 320x320 Top webp q85" }}
+    <img class="avatar" src="{{ $img.RelPermalink }}" width="160" height="160" alt="Photo of {{ site.Params.name }}">
+  {{- end }}
+  <div class="profile-text">
+    <p class="profile-name">{{ site.Params.name }}</p>
+    <p class="profile-role">{{ site.Params.role }}<br>{{ site.Params.employer }}</p>
+    <p class="profile-location">{{ site.Params.location }}</p>
+  </div>
+  <ul class="profile-links">
+    {{- range site.Params.links }}
+      <li><a href="{{ .url }}"{{ if not (hasPrefix .url "mailto:") }} rel="me noopener"{{ end }}>{{ .name }}</a></li>
+    {{- end }}
+  </ul>
+</aside>

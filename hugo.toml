@@ -1,0 +1,81 @@
+# ─────────────────────────────────────────────────────────────
+#  Site settings. Most day-to-day edits only touch [params].
+# ─────────────────────────────────────────────────────────────
+baseURL = "https://kyleliamwalker.github.io/"
+locale = "en-GB"
+title = "Kyle L. Walker"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]   # no tags/categories pages
+
+[params]
+  description = "Kyle L. Walker, Lecturer at the University of Liverpool, working on marine and soft robotics."
+  # Sidebar profile
+  name = "Kyle L. Walker"
+  role = "Lecturer"
+  employer = "University of Liverpool"
+  location = "Liverpool, UK"
+  avatar = "images/Headshot-Prof-cropped.png"   # file lives in assets/images/
+  # How many news items to show on the homepage
+  homeNewsCount = 5
+
+  # Sidebar links: delete a line to hide it, or add your own.
+  [[params.links]]
+    name = "Email"
+    url = "mailto:klwalker@liverpool.ac.uk"
+  [[params.links]]
+    name = "Google Scholar"
+    url = "https://scholar.google.co.uk/citations?user=cZDL820AAAAJ&hl=en"
+  [[params.links]]
+    name = "ORCID"
+    url = "https://orcid.org/0000-0002-1938-4222"
+  [[params.links]]
+    name = "ResearchGate"
+    url = "https://www.researchgate.net/profile/Kyle-Walker-8"
+  [[params.links]]
+    name = "GitHub"
+    url = "https://github.com/kyleliamwalker"
+  [[params.links]]
+    name = "LinkedIn"
+    url = "https://www.linkedin.com/in/kyle-walker-8a325b133/"
+  [[params.links]]
+    name = "X / Twitter"
+    url = "https://x.com/kyleliamwalker"
+
+# Top menu: order follows "weight".
+[menus]
+  [[menus.main]]
+    name = "About"
+    pageRef = "/"
+    weight = 1
+  [[menus.main]]
+    name = "Research"
+    pageRef = "/research"
+    weight = 2
+  [[menus.main]]
+    name = "Publications"
+    pageRef = "/publications"
+    weight = 3
+  [[menus.main]]
+    name = "News"
+    pageRef = "/news"
+    weight = 4
+  [[menus.main]]
+    name = "Awards"
+    pageRef = "/awards"
+    weight = 5
+  [[menus.main]]
+    name = "Workshops"
+    pageRef = "/workshops"
+    weight = 6
+  [[menus.main]]
+    name = "CV"
+    url = "/files/CV_HKUST.pdf"
+    weight = 7
+
+[markup.goldmark.renderer]
+  unsafe = true   # allows raw HTML inside Markdown when needed
+
+
+[outputs]
+  home = ["html", "rss"]
+  section = ["html"]

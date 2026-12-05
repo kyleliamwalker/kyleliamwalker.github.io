@@ -1,0 +1,14 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+<ul class="card-list">
+  {{- range .Pages.ByDate.Reverse }}
+  <li>
+    {{- if .Params.link }}<a class="card-title" href="{{ .Params.link }}">{{ .Title }}</a>
+    {{- else if .Content }}<a class="card-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
+    {{- else }}<span class="card-title">{{ .Title }}</span>{{ end }}
+    <p class="muted">{{ with .Params.venue }}{{ . }} · {{ end }}{{ with .Params.location }}{{ . }} · {{ end }}{{ .Date.Format "January 2006" }}</p>
+  </li>
+  {{- end }}
+</ul>
+{{ end }}

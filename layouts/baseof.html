@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="{{ site.Language.Locale | default "en" }}">
+<head>
+  {{ partial "head.html" . }}
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="site-title" href="{{ "/" | relURL }}">{{ site.Title }}</a>
+      <nav class="site-nav" aria-label="Main">
+        {{- $current := . }}
+        {{- range site.Menus.main }}
+          {{- $active := or ($current.IsMenuCurrent "main" .) ($current.HasMenuCurrent "main" .) }}
+          {{- with .Page }}{{ if and (eq .Kind "section") (eq $current.Section .Section) }}{{ $active = true }}{{ end }}{{ end }}
+          <a href="{{ .URL }}"{{ if $active }} aria-current="page"{{ end }}>{{ .Name }}</a>
+        {{- end }}
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap layout">
+    {{ partial "sidebar.html" . }}
+    <main id="main" class="content">
+      {{ block "main" . }}{{ end }}
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap">© {{ now.Year }} {{ site.Params.name }}</div>
+  </footer>
+</body>
+</html>

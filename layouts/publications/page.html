@@ -1,0 +1,15 @@
+{{ define "main" }}
+<article class="prose">
+  <p class="eyebrow"><a href="{{ "/publications/" | relURL }}">← Publications</a></p>
+  <h1>{{ .Title }}</h1>
+  <p class="pub-meta">
+    {{ partial "authors.html" . }}
+    {{- with .Params.venue }}<br><em>{{ . }}</em>, {{ end }}{{ $.Date.Format "2006" }}
+  </p>
+  {{- with .Params.link }}<p><a class="pill" href="{{ . }}">Read the paper</a></p>{{ end }}
+  {{- with .Content }}
+  <h2>Abstract</h2>
+  {{ . }}
+  {{- end }}
+</article>
+{{ end }}

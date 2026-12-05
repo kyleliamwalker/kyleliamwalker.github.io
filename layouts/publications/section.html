@@ -1,0 +1,21 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+{{- range .Pages.GroupByDate "2006" }}
+<section class="year-group">
+  <h2 class="year">{{ .Key }}</h2>
+  <ol class="pub-list">
+    {{- range .Pages }}
+    <li class="pub">
+      <a class="pub-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
+      <div class="pub-meta">
+        {{ partial "authors.html" . }}
+        {{- with .Params.venue }}<br><em>{{ . }}</em>{{ end }}
+      </div>
+      {{- with .Params.link }}<a class="pill" href="{{ . }}">Paper</a>{{ end }}
+    </li>
+    {{- end }}
+  </ol>
+</section>
+{{- end }}
+{{ end }}
