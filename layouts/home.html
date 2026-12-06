@@ -4,26 +4,19 @@
   {{ .Content }}
 </article>
 
-{{- /* Highlight clips (set in content/_index.md) */}}
-{{- with .Params.highlights }}
-<section class="highlights" aria-label="Research highlights">
-  <p class="section-label">Highlights</p>
-  <ul class="highlight-grid">
-    {{- range . }}
-    <li class="highlight">
-      <div class="highlight-media">
-        {{- if .video }}
-          <video src="{{ printf "/videos/%s" .video | relURL }}" autoplay muted loop playsinline preload="metadata"></video>
-        {{- else }}
-          <span class="highlight-placeholder">{{ partial "icon.html" "play" }}<span>Video coming soon</span></span>
-        {{- end }}
-      </div>
-      {{- if .link }}<a class="highlight-caption" href="{{ .link | relURL }}">{{ .title }}&nbsp;→</a>
-      {{- else }}<span class="highlight-caption">{{ .title }}</span>{{ end }}
-    </li>
+{{- /* Intro clips (set in content/_index.md) */}}
+{{- with .Params.videos }}
+<ul class="intro-videos" aria-label="Robots in action">
+  {{- range . }}
+  <li class="intro-video">
+    {{- if . }}
+      <video src="{{ printf "/videos/%s" . | relURL }}" autoplay muted loop playsinline preload="metadata"></video>
+    {{- else }}
+      <span class="video-placeholder">{{ partial "icon.html" "play" }}<span>Video coming soon</span></span>
     {{- end }}
-  </ul>
-</section>
+  </li>
+  {{- end }}
+</ul>
 {{- end }}
 
 {{- /* Opportunities (text in content/opportunities/index.md) */}}

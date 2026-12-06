@@ -2,6 +2,30 @@
 <h1>{{ .Title }}</h1>
 {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
 
+{{- /* Research topics (set in content/research/_index.md) */}}
+{{- with .Params.topics }}
+<section class="topics">
+  <h2>Research topics</h2>
+  {{- range . }}
+  <article class="topic">
+    <div class="topic-media">
+      {{- with .image }}{{ with resources.Get . }}
+        {{- $t := .Process "resize 800x webp q80" }}
+        <img src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="" loading="lazy" decoding="async">
+      {{- end }}{{ else }}
+        <span class="pub-thumb-placeholder">{{ partial "icon.html" "file" }}</span>
+      {{- end }}
+    </div>
+    <div class="topic-text">
+      <h3>{{ .title }}</h3>
+      {{- with .text }}<p>{{ . | markdownify }}</p>{{ end }}
+      {{- with .cta }}<p class="topic-cta">{{ . | markdownify }}</p>{{ end }}
+    </div>
+  </article>
+  {{- end }}
+</section>
+{{- end }}
+
 {{- with .Pages.ByWeight }}
 <section class="projects">
   <h2>Projects &amp; highlights</h2>

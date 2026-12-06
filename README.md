@@ -36,12 +36,12 @@ The file name becomes the page address, and the title is pre-filled from it (edi
 
 | To change… | Edit |
 |---|---|
-| Home page intro and highlight clips | `content/_index.md` (clips: the `highlights` list at the top) |
+| Home page intro and video clips | `content/_index.md` (clips: the `videos` list at the top) |
 | Opportunities box on the home page | `content/opportunities/index.md` |
 | Photo collage | `content/about.md` |
 | About page bio | `content/about.md` |
-| Research overview | `content/research/_index.md` |
-| Research projects | one file per project in `content/research/` (see below) |
+| Research overview and topics | `content/research/_index.md` (topics: the `topics` list at the top) |
+| Research projects | one file per project in `content/research/` (see "Research page" below) |
 | Teaching page | `content/teaching.md` |
 | Name, role, department, affiliation, location, photo | `hugo.toml` → `[params]` |
 | Email and icon links in the sidebar | `hugo.toml` → `email` and `[[params.social]]` |
@@ -50,11 +50,21 @@ The file name becomes the page address, and the title is pre-filled from it (edi
 
 **Sidebar icons:** each `[[params.social]]` entry has a `name` (shown on hover), a `url` and an `icon`, which is the name of a file in `assets/icons/` without `.svg`. To add a new icon, drop an SVG into that folder (e.g. from [Font Awesome](https://fontawesome.com/search?ic=free)).
 
+
+## Research page
+
+The Research page has three parts, top to bottom:
+
+1. **Overview:** the text below the `---` in `content/research/_index.md`.
+2. **Research topics:** the `topics` list at the top of the same file. Each topic has a `title`, an `image` (shown as a small square; photos work best), a short `text` paragraph, and an optional closing `cta` line. Add, remove or reorder topics by editing the list.
+3. **Projects & highlights:** one file per project in `content/research/` (`hugo new content research/project-name.md`). `weight` sets the order. If the file has text below the `---`, its card links to a project page that also lists the papers named in `publications`; otherwise it's a card only. `coming-soon.md` is a placeholder card you can edit or delete.
+
 ## Images and files
 
 - **Images:** put them in `assets/images/` and use `![description](/images/name.jpg)` in any page. Large photos are resized and compressed automatically.
+- **Spare photos:** `assets/images/spare-photos/` holds photos that aren't used on the site yet (e.g. for news items). Use them as `/images/spare-photos/name.jpg`. (`.heic` files can't be shown on the web; convert them to `.jpg` first.)
 - **Files (PDFs etc.):** put them in `static/files/`. They appear at `/files/name.pdf`.
-- **Highlight clips:** put video files in `static/videos/` and add the file name to `video:` in the `highlights` list in `content/_index.md`. Keep clips short and small (ideally under ~10 MB).
+- **Home page clips:** put video files (`.mp4`) in `static/videos/` and add the file names to the `videos` list in `content/_index.md`. Keep clips short and small (ideally under ~10 MB).
 
 ## Layout and design
 
