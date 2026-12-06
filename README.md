@@ -1,36 +1,55 @@
 # kyleliamwalker.github.io
 
-Personal website, built with [Hugo](https://gohugo.io) and published to GitHub Pages automatically whenever `master` is pushed.
+Personal website, built with [Hugo](https://gohugo.io). Every push to `master` publishes it to GitHub Pages automatically (takes about a minute; progress is under the repo's **Actions** tab).
 
-## Preview locally
+## Workflow
+
+1. Edit or add a file (see below).
+2. Preview (optional): run `hugo server` and open http://localhost:1313. The page reloads as you save.
+3. Commit and push to `master`. That's it: the site rebuilds and goes live.
+
+Quick edits also work straight from the GitHub website: open a file, click the pencil, edit, commit. The site updates the same way.
+
+## Adding things
+
+Run one of these from the project folder. It creates a file with all the fields ready to fill in:
 
 ```
-hugo server
+hugo new content news/my-talk-name.md
+hugo new content publications/journal-2025.md
+hugo new content awards/award-name.md
+hugo new content workshops/workshop-name.md
 ```
 
-Then open http://localhost:1313. The page reloads as you save files. Nothing goes live until you push.
+The file name becomes the page address, and the title is pre-filled from it (edit as needed). Without Hugo, you can instead copy any existing file in the same folder and change it.
 
-## Common edits
+| Item | Where it shows | Notes |
+|---|---|---|
+| **News** (`content/news/`) | Home page (latest 5) and the full list at `/news/` | Leave the text below the `---` empty to list the item without its own page. |
+| **Publication** (`content/publications/`) | Publications page, grouped by year | `K. L. Walker` in `authors` is bolded automatically. Put the abstract below the `---`. |
+| **Award** (`content/awards/`) | About page, "Grants & Awards" | `weight` sets the order (1 = top). |
+| **Workshop** (`content/workshops/`) | About page, "Workshops organised" | `link` points the title at the workshop's website. |
+
+## Editing pages
 
 | To change… | Edit |
 |---|---|
-| Name, role, affiliation, sidebar links | `hugo.toml` → `[params]` |
-| Top menu (incl. CV link) | `hugo.toml` → `[menus]` |
-| Homepage text | `content/_index.md` |
+| Home page intro and photo | `content/_index.md` |
+| About page bio | `content/about.md` |
 | Research page | `content/research.md` |
+| Teaching page | `content/teaching.md` |
+| Name, role, affiliation, location, photo | `hugo.toml` → `[params]` |
+| Email and icon links in the sidebar | `hugo.toml` → `email` and `[[params.social]]` |
+| Top menu | `hugo.toml` → `[menus]` |
+| Number of news items on the home page | `hugo.toml` → `homeNewsCount` |
 
-**Add a news item:** copy any file in `content/news/`, change the front matter, and write the post below it. Leave the body empty to list it without a page. The homepage shows the latest five automatically.
+**Sidebar icons:** each `[[params.social]]` entry has a `name` (shown on hover), a `url` and an `icon`, which is the name of a file in `assets/icons/` without `.svg`. To add a new icon, drop an SVG into that folder (e.g. from [Font Awesome](https://fontawesome.com/search?ic=free)).
 
-**Add a publication:** copy a file in `content/publications/` and edit `title`, `date`, `authors`, `venue` and `link`. Put the abstract below the `---`.
+## Images and files
 
-**Add an award:** copy a file in `content/awards/`; `weight` sets the order (1 = top).
-
-**Add a workshop:** copy a file in `content/workshops/`; `link` points the title at an external site.
-
-**Images:** put them in `assets/images/` and use `![description](/images/name.jpg)`. Large photos are resized and compressed automatically.
-
-**Files (PDFs, CVs):** put them in `static/files/`; they appear at `/files/name.pdf`.
+- **Images:** put them in `assets/images/` and use `![description](/images/name.jpg)` in any page. Large photos are resized and compressed automatically.
+- **Files (PDFs etc.):** put them in `static/files/`. They appear at `/files/name.pdf`.
 
 ## Layout and design
 
-Templates are in `layouts/`, styles in `assets/css/main.css`.
+Templates are in `layouts/`, styles in `assets/css/main.css`, and the templates for new content in `archetypes/`.

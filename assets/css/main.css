@@ -69,22 +69,28 @@ h2 { font-size: 1.3rem; }
 .profile-name { font-weight: 700; font-size: 1.1rem; }
 .profile-role { color: var(--text); }
 .profile-location { color: var(--muted); }
-.profile-links { list-style: none; padding: 0; margin: 1rem 0 0; border-top: 1px solid var(--border); padding-top: 1rem; }
-.profile-links li { margin: 0.2rem 0; }
-.profile-links a { text-decoration: none; }
-.profile-links a:hover { text-decoration: underline; }
+.icon { width: 1em; height: 1em; fill: currentColor; flex-shrink: 0; }
+.profile-contact { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+.contact-link { display: flex; align-items: center; gap: 0.5rem; text-decoration: none; overflow-wrap: anywhere; }
+.contact-link:hover span { text-decoration: underline; }
+.social-links { list-style: none; padding: 0; margin: 1rem 0 0; display: flex; align-items: center; gap: 1.1rem; }
+.social-links a { display: block; line-height: 0; color: var(--muted); transition: color 0.15s; }
+.social-links a:hover, .social-links a:focus-visible { color: var(--accent); }
+.social-links .icon { width: 1.75rem; height: 1.75rem; }
+.social-links .icon-liverpool { height: 2.1rem; }
 
 @media (max-width: 760px) {
-  .layout { grid-template-columns: 1fr; gap: 1.5rem; padding-block: 1.5rem 3rem; }
+  .layout { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; padding-block: 1.5rem 3rem; }
   .profile {
     position: static; display: grid; grid-template-columns: 88px 1fr; gap: 0 1rem; align-items: center;
     padding-bottom: 1.25rem; border-bottom: 1px solid var(--border);
   }
   .avatar { width: 88px; height: 88px; margin: 0; }
-  .profile-links {
-    grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0.25rem 1rem;
-    border-top: 0; padding-top: 0; margin-top: 0.75rem;
+  .profile-contact {
+    grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 0.5rem 1rem; border-top: 0; padding-top: 0; margin-top: 0.75rem;
   }
+  .social-links { margin: 0; }
   body { font-size: 16px; }
   h1 { font-size: 1.6rem; }
 }
@@ -137,3 +143,4 @@ a.card-title:hover { text-decoration: underline; }
 
 /* ── Footer ──────────────────────────────────────────────── */
 .site-footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; padding-block: 1.5rem; }
+.about-section { margin-top: 2.5rem; }

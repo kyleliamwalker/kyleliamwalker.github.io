@@ -1,0 +1,36 @@
+{{ define "main" }}
+<article class="prose">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+</article>
+
+{{- with site.GetPage "/awards" }}{{ with .Pages }}
+<section class="about-section">
+  <h2>Grants &amp; Awards</h2>
+  <ul class="card-list">
+    {{- range .ByWeight }}
+    <li>
+      <a class="card-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
+      {{- with .Params.summary }}<p>{{ . }}</p>{{ end }}
+    </li>
+    {{- end }}
+  </ul>
+</section>
+{{- end }}{{ end }}
+
+{{- with site.GetPage "/workshops" }}{{ with .Pages }}
+<section class="about-section">
+  <h2>Workshops organised</h2>
+  <ul class="card-list">
+    {{- range .ByDate.Reverse }}
+    <li>
+      {{- if .Params.link }}<a class="card-title" href="{{ .Params.link }}">{{ .Title }}</a>
+      {{- else if .Content }}<a class="card-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
+      {{- else }}<span class="card-title">{{ .Title }}</span>{{ end }}
+      <p class="muted">{{ with .Params.venue }}{{ . }} · {{ end }}{{ with .Params.location }}{{ . }} · {{ end }}{{ .Date.Format "January 2006" }}</p>
+    </li>
+    {{- end }}
+  </ul>
+</section>
+{{- end }}{{ end }}
+{{ end }}

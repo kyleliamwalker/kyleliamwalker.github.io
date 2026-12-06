@@ -1,0 +1,7 @@
+{{- /* Inline an SVG icon from assets/icons/<name>.svg, e.g. partial "icon.html" "github".
+       Credits/licences are in a comment inside each SVG file. */ -}}
+{{- $name := . -}}
+{{- with resources.Get (printf "icons/%s.svg" $name) -}}
+  {{- $attrs := printf `<svg class="icon icon-%s" aria-hidden="true" focusable="false" ` $name -}}
+  {{- replace .Content "<svg " $attrs | safeHTML -}}
+{{- end -}}

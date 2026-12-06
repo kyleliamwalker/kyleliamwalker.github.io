@@ -8,9 +8,16 @@
     <p class="profile-role">{{ site.Params.role }}<br>{{ site.Params.employer }}</p>
     <p class="profile-location">{{ site.Params.location }}</p>
   </div>
-  <ul class="profile-links">
-    {{- range site.Params.links }}
-      <li><a href="{{ .url }}"{{ if not (hasPrefix .url "mailto:") }} rel="me noopener"{{ end }}>{{ .name }}</a></li>
+  <div class="profile-contact">
+    {{- with site.Params.email }}
+    <a class="contact-link" href="mailto:{{ . }}">{{ partial "icon.html" "email" }}<span>{{ . }}</span></a>
     {{- end }}
-  </ul>
+    {{- with site.Params.social }}
+    <ul class="social-links">
+      {{- range . }}
+      <li><a href="{{ .url }}" rel="me noopener" aria-label="{{ .name }}" title="{{ .name }}">{{ partial "icon.html" .icon }}</a></li>
+      {{- end }}
+    </ul>
+    {{- end }}
+  </div>
 </aside>

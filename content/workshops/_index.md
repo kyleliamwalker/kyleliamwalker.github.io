@@ -1,4 +1,3 @@
 ---
 title: "Workshops"
-aliases: ["/teaching/"]
 ---

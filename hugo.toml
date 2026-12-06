@@ -18,59 +18,54 @@ disableKinds = ["taxonomy", "term"]   # no tags/categories pages
   # How many news items to show on the homepage
   homeNewsCount = 5
 
-  # Sidebar links: delete a line to hide it, or add your own.
-  [[params.links]]
-    name = "Email"
-    url = "mailto:klwalker@liverpool.ac.uk"
-  [[params.links]]
+  # Contact block under your name in the sidebar
+  email = "klwalker@liverpool.ac.uk"
+
+  # Icon links shown in one row under the email.
+  # "icon" must match a file in assets/icons/ (without .svg).
+  [[params.social]]
+    name = "University of Liverpool"
+    url = "https://www.liverpool.ac.uk/people/kyle-walker"
+    icon = "liverpool"
+  [[params.social]]
     name = "Google Scholar"
     url = "https://scholar.google.co.uk/citations?user=cZDL820AAAAJ&hl=en"
-  [[params.links]]
-    name = "ORCID"
-    url = "https://orcid.org/0000-0002-1938-4222"
-  [[params.links]]
-    name = "ResearchGate"
-    url = "https://www.researchgate.net/profile/Kyle-Walker-8"
-  [[params.links]]
-    name = "GitHub"
-    url = "https://github.com/kyleliamwalker"
-  [[params.links]]
+    icon = "google-scholar"
+  [[params.social]]
     name = "LinkedIn"
     url = "https://www.linkedin.com/in/kyle-walker-8a325b133/"
-  [[params.links]]
-    name = "X / Twitter"
+    icon = "linkedin"
+  [[params.social]]
+    name = "X"
     url = "https://x.com/kyleliamwalker"
+    icon = "x"
+  [[params.social]]
+    name = "GitHub"
+    url = "https://github.com/kyleliamwalker"
+    icon = "github"
 
 # Top menu: order follows "weight".
 [menus]
   [[menus.main]]
-    name = "About"
+    name = "Home"
     pageRef = "/"
     weight = 1
   [[menus.main]]
+    name = "About"
+    pageRef = "/about"
+    weight = 2
+  [[menus.main]]
     name = "Research"
     pageRef = "/research"
-    weight = 2
+    weight = 3
   [[menus.main]]
     name = "Publications"
     pageRef = "/publications"
-    weight = 3
-  [[menus.main]]
-    name = "News"
-    pageRef = "/news"
     weight = 4
   [[menus.main]]
-    name = "Awards"
-    pageRef = "/awards"
+    name = "Teaching"
+    pageRef = "/teaching"
     weight = 5
-  [[menus.main]]
-    name = "Workshops"
-    pageRef = "/workshops"
-    weight = 6
-  [[menus.main]]
-    name = "CV"
-    url = "/files/CV_HKUST.pdf"
-    weight = 7
 
 [markup.goldmark.renderer]
   unsafe = true   # allows raw HTML inside Markdown when needed
