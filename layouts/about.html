@@ -4,6 +4,26 @@
   {{ .Content }}
 </article>
 
+{{- /* Career timeline (set in content/about.md) */}}
+{{- with .Params.career }}
+<section class="about-section">
+  <h2>Career</h2>
+  {{- with $.Params.cv }}{{ if fileExists (printf "static/files/%s" .) }}
+  <p><a class="pill" href="{{ printf "/files/%s" . | relURL }}">{{ partial "icon.html" "file" }} Download CV (PDF)</a></p>
+  {{- end }}{{ end }}
+  <ol class="timeline">
+    {{- range . }}
+    <li class="timeline-item timeline-{{ .type | default "work" }}">
+      <span class="timeline-when">{{ .when }}</span>
+      <span class="timeline-role">{{ .role }}</span>
+      {{- with .where }}<span class="timeline-where">{{ . }}</span>{{ end }}
+    </li>
+    {{- end }}
+  </ol>
+  <p class="timeline-key"><span class="timeline-work">Positions</span><span class="timeline-education">Education</span><span class="timeline-visit">Research visits</span></p>
+</section>
+{{- end }}
+
 {{- with site.GetPage "/awards" }}{{ with .Pages }}
 <section class="about-section">
   <h2>Grants &amp; Awards</h2>
