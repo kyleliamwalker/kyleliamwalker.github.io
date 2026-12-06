@@ -8,15 +8,22 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="site-title" href="{{ "/" | relURL }}">{{ site.Title }}</a>
-      <nav class="site-nav" aria-label="Main">
-        {{- $current := . }}
-        {{- range site.Menus.main }}
-          {{- $active := or ($current.IsMenuCurrent "main" .) ($current.HasMenuCurrent "main" .) }}
-          {{- with .Page }}{{ if and (eq .Kind "section") (eq $current.Section .Section) }}{{ $active = true }}{{ end }}{{ end }}
-          <a href="{{ .URL }}"{{ if $active }} aria-current="page"{{ end }}>{{ .Name }}</a>
-        {{- end }}
-      </nav>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Main">
+          {{- $current := . }}
+          {{- range site.Menus.main }}
+            {{- $active := or ($current.IsMenuCurrent "main" .) ($current.HasMenuCurrent "main" .) }}
+            {{- with .Page }}{{ if and (eq .Kind "section") (eq $current.Section .Section) }}{{ $active = true }}{{ end }}{{ end }}
+            <a href="{{ .URL }}"{{ if $active }} aria-current="page"{{ end }}>{{ .Name }}</a>
+          {{- end }}
+        </nav>
+        <button class="theme-toggle" type="button" aria-label="Switch between light and dark mode" title="Light / dark mode">
+          <span class="theme-icon-dark">{{ partial "icon.html" "moon" }}</span>
+          <span class="theme-icon-light">{{ partial "icon.html" "sun" }}</span>
+        </button>
+      </div>
     </div>
+    <div class="wave" aria-hidden="true"></div>
   </header>
 
   <div class="wrap layout">
@@ -27,7 +34,27 @@
   </div>
 
   <footer class="site-footer">
-    <div class="wrap">© {{ now.Year }} {{ site.Params.name }}</div>
+    <div class="wave wave-flip" aria-hidden="true"></div>
+    <div class="wrap footer-inner">
+      <span>© {{ now.Year }} {{ site.Params.name }} · {{ site.Params.employer }}</span>
+      {{- with site.Params.social }}
+      <ul class="footer-links">
+        {{- range . }}
+        <li><a href="{{ .url }}" rel="me noopener" aria-label="{{ .name }}" title="{{ .name }}">{{ partial "icon.html" .icon }}</a></li>
+        {{- end }}
+      </ul>
+      {{- end }}
+    </div>
   </footer>
+
+  <script>
+    // Light/dark toggle: remembers the visitor's choice; otherwise follows their system setting.
+    document.querySelector('.theme-toggle').addEventListener('click', function () {
+      var root = document.documentElement;
+      var dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+      root.dataset.theme = dark ? 'light' : 'dark';
+      try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+    });
+  </script>
 </body>
 </html>

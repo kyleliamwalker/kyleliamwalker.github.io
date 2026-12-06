@@ -59,3 +59,5 @@ The file name becomes the page address, and the title is pre-filled from it (edi
 ## Layout and design
 
 Templates are in `layouts/`, styles in `assets/css/main.css`, and the templates for new content in `archetypes/`.
+
+**Colours and fonts** are set at the top of `assets/css/main.css`: the light palette in `:root`, the dark palette below it, and the fonts in `--font-body` and `--font-head` (font files are in `static/fonts/`).

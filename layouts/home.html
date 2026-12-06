@@ -1,5 +1,5 @@
 {{ define "main" }}
-<article class="prose">
+<article class="prose home-intro">
   <h1>{{ .Title }}</h1>
   {{ .Content }}
 </article>
@@ -7,6 +7,7 @@
 {{- /* Highlight clips (set in content/_index.md) */}}
 {{- with .Params.highlights }}
 <section class="highlights" aria-label="Research highlights">
+  <p class="section-label">Highlights</p>
   <ul class="highlight-grid">
     {{- range . }}
     <li class="highlight">
@@ -17,7 +18,7 @@
           <span class="highlight-placeholder">{{ partial "icon.html" "play" }}<span>Video coming soon</span></span>
         {{- end }}
       </div>
-      {{- if .link }}<a class="highlight-caption" href="{{ .link | relURL }}">{{ .title }} →</a>
+      {{- if .link }}<a class="highlight-caption" href="{{ .link | relURL }}">{{ .title }}&nbsp;→</a>
       {{- else }}<span class="highlight-caption">{{ .title }}</span>{{ end }}
     </li>
     {{- end }}
