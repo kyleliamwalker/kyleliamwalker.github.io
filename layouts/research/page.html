@@ -1,0 +1,34 @@
+{{ define "main" }}
+<article class="prose">
+  <p class="eyebrow"><a href="{{ "/research/" | relURL }}">← Research</a></p>
+  <h1>{{ .Title }}</h1>
+  {{- with .Params.image }}{{ with resources.Get . }}
+    {{- $f := .Process "resize 1400x webp q82" }}
+  <figure class="pub-figure">
+    <img src="{{ $f.RelPermalink }}" width="{{ $f.Width }}" height="{{ $f.Height }}" alt="">
+  </figure>
+  {{- end }}{{ end }}
+  {{ .Content }}
+</article>
+
+{{- /* Related publications: list the file names (without .md) in `publications`. */}}
+{{- with .Params.publications }}
+<section class="related-pubs">
+  <h2>Related publications</h2>
+  <ol class="pub-list">
+    {{- range . }}{{ with site.GetPage (printf "/publications/%s" .) }}
+    <li class="pub">
+      {{ partial "pub-thumb.html" . }}
+      <div class="pub-body">
+        <a class="pub-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
+        <div class="pub-meta">
+          {{ partial "authors.html" . }}
+          {{- with .Params.venue }}<br><em>{{ . }}</em>, {{ end }}{{ .Date.Format "2006" }}
+        </div>
+      </div>
+    </li>
+    {{- end }}{{ end }}
+  </ol>
+</section>
+{{- end }}
+{{ end }}

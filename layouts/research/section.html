@@ -1,0 +1,32 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+
+{{- with .Pages.ByWeight }}
+<section class="projects">
+  <h2>Projects &amp; highlights</h2>
+  <ul class="project-grid">
+    {{- range . }}
+    {{- $linked := .Content }}
+    <li class="project-card">
+      {{- if $linked }}<a class="project-link" href="{{ .RelPermalink }}">{{ else }}<div class="project-link">{{ end }}
+        <div class="project-image">
+          {{- with .Params.image }}{{ with resources.Get . }}
+            {{- $t := .Process "resize 640x webp q80" }}
+            <img src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="" loading="lazy" decoding="async">
+          {{- end }}{{ else }}
+            <span class="pub-thumb-placeholder">{{ partial "icon.html" "file" }}</span>
+          {{- end }}
+        </div>
+        <div class="project-text">
+          <h3>{{ .Title }}</h3>
+          {{- with .Params.summary }}<p>{{ . }}</p>{{ end }}
+          {{- if $linked }}<span class="more">Read more →</span>{{ end }}
+        </div>
+      {{- if $linked }}</a>{{ else }}</div>{{ end }}
+    </li>
+    {{- end }}
+  </ul>
+</section>
+{{- end }}
+{{ end }}

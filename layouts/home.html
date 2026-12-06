@@ -4,6 +4,36 @@
   {{ .Content }}
 </article>
 
+{{- /* Highlight clips (set in content/_index.md) */}}
+{{- with .Params.highlights }}
+<section class="highlights" aria-label="Research highlights">
+  <ul class="highlight-grid">
+    {{- range . }}
+    <li class="highlight">
+      <div class="highlight-media">
+        {{- if .video }}
+          <video src="{{ printf "/videos/%s" .video | relURL }}" autoplay muted loop playsinline preload="metadata"></video>
+        {{- else }}
+          <span class="highlight-placeholder">{{ partial "icon.html" "play" }}<span>Video coming soon</span></span>
+        {{- end }}
+      </div>
+      {{- if .link }}<a class="highlight-caption" href="{{ .link | relURL }}">{{ .title }} →</a>
+      {{- else }}<span class="highlight-caption">{{ .title }}</span>{{ end }}
+    </li>
+    {{- end }}
+  </ul>
+</section>
+{{- end }}
+
+{{- /* Opportunities (text in content/opportunities/index.md) */}}
+{{- with site.GetPage "/opportunities" }}
+<section class="opportunities">
+  <h2>{{ .Title }}</h2>
+  <div class="prose">{{ .Content }}</div>
+  {{- with site.Params.email }}<p><a class="pill" href="mailto:{{ . }}">Get in touch</a></p>{{ end }}
+</section>
+{{- end }}
+
 {{- $news := where site.RegularPages "Section" "news" }}
 {{- with $news }}
 <section class="home-news">

@@ -19,6 +19,7 @@ hugo new content news/my-talk-name.md
 hugo new content publications/journal-2025.md
 hugo new content awards/award-name.md
 hugo new content workshops/workshop-name.md
+hugo new content research/project-name.md
 ```
 
 The file name becomes the page address, and the title is pre-filled from it (edit as needed). Without Hugo, you can instead copy any existing file in the same folder and change it.
@@ -29,14 +30,18 @@ The file name becomes the page address, and the title is pre-filled from it (edi
 | **Publication** (`content/publications/`) | Publications page, grouped by year | `K. L. Walker` in `authors` is bolded automatically. Put the abstract below the `---`. |
 | **Award** (`content/awards/`) | About page, "Grants & Awards" | `weight` sets the order (1 = top). |
 | **Workshop** (`content/workshops/`) | About page, "Workshops organised" | `link` points the title at the workshop's website. |
+| **Research project** (`content/research/`) | Research page, "Projects & highlights" | `weight` sets the order; `publications` lists related papers by file name (e.g. `icra2024`), shown on the project page. |
 
 ## Editing pages
 
 | To change… | Edit |
 |---|---|
-| Home page intro and photo | `content/_index.md` |
+| Home page intro and highlight clips | `content/_index.md` (clips: the `highlights` list at the top) |
+| Opportunities box on the home page | `content/opportunities/index.md` |
+| Photo collage | `content/about.md` |
 | About page bio | `content/about.md` |
-| Research page | `content/research.md` |
+| Research overview | `content/research/_index.md` |
+| Research projects | one file per project in `content/research/` (see below) |
 | Teaching page | `content/teaching.md` |
 | Name, role, department, affiliation, location, photo | `hugo.toml` → `[params]` |
 | Email and icon links in the sidebar | `hugo.toml` → `email` and `[[params.social]]` |
@@ -49,6 +54,7 @@ The file name becomes the page address, and the title is pre-filled from it (edi
 
 - **Images:** put them in `assets/images/` and use `![description](/images/name.jpg)` in any page. Large photos are resized and compressed automatically.
 - **Files (PDFs etc.):** put them in `static/files/`. They appear at `/files/name.pdf`.
+- **Highlight clips:** put video files in `static/videos/` and add the file name to `video:` in the `highlights` list in `content/_index.md`. Keep clips short and small (ideally under ~10 MB).
 
 ## Layout and design
 

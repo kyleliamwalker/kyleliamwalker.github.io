@@ -158,3 +158,33 @@ a.card-title:hover { text-decoration: underline; }
 /* ── Footer ──────────────────────────────────────────────── */
 .site-footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; padding-block: 1.5rem; }
 .about-section { margin-top: 2.5rem; }
+
+/* Research projects */
+.projects { margin-top: 3rem; }
+.project-grid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.25rem; }
+.project-card { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: var(--surface); transition: border-color 0.15s, transform 0.15s; }
+.project-card:has(a.project-link):hover { border-color: var(--accent); transform: translateY(-2px); }
+.project-link { display: flex; flex-direction: column; height: 100%; color: inherit; text-decoration: none; }
+.project-image { display: grid; place-items: center; aspect-ratio: 16 / 10; background: #fff; border-bottom: 1px solid var(--border); }
+.project-image img { width: 100%; height: 100%; object-fit: contain; padding: 6px; }
+.project-image .pub-thumb-placeholder { background: var(--surface); }
+.project-text { padding: 0.9rem 1rem 1.1rem; }
+.project-text h3 { font-size: 1.05rem; margin: 0 0 0.4rem; }
+.project-text p { margin: 0 0 0.6rem; color: var(--muted); font-size: 0.93rem; line-height: 1.5; }
+.project-text .more { font-size: 0.9rem; color: var(--accent); }
+.related-pubs { margin-top: 2.5rem; }
+
+/* Homepage: highlights and opportunities */
+.highlights { margin: 2rem 0 0; }
+.highlight-grid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
+.highlight-media { aspect-ratio: 16 / 10; border-radius: 8px; overflow: hidden; background: var(--surface); border: 1px solid var(--border); }
+.highlight-media video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.highlight-placeholder { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem; height: 100%; color: var(--muted); font-size: 0.85rem; }
+.highlight-placeholder .icon { width: 2.25rem; height: 2.25rem; opacity: 0.6; }
+.highlight-caption { display: block; margin-top: 0.5rem; font-weight: 600; font-size: 0.95rem; text-decoration: none; }
+span.highlight-caption { color: var(--text); }
+a.highlight-caption:hover { text-decoration: underline; }
+.opportunities { margin-top: 3rem; padding: 1.25rem 1.5rem; border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 8px; background: var(--surface); }
+.opportunities h2 { margin-top: 0; }
+.opportunities .prose p { margin: 0 0 0.8rem; }
+.opportunities > p:last-child { margin: 0.25rem 0 0; }
