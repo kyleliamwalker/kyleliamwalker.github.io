@@ -8,11 +8,18 @@
       {{- range . }}
       {{- $logo := . }}
       {{- with resources.Get .image }}
+      {{- /* SVGs are used as-is; other images are optionally cropped, then resized. */}}
       {{- $img := . }}
-      {{- if ne .MediaType.SubType "svg" }}{{ $src := . }}{{ with $logo.crop }}{{ $src = $src.Crop (printf "%s Center" .) }}{{ end }}{{ $img = $src.Process "resize x150 webp q90" }}{{ end }}
+      {{- $raster := ne .MediaType.SubType "svg" }}
+      {{- if $raster }}
+        {{- with $logo.crop }}{{ $img = $img.Crop (printf "%s Center" .) }}{{ end }}
+        {{- $img = $img.Process "resize x150 webp q90" }}
+      {{- end }}
       <li>
         {{- if $logo.link }}<a href="{{ $logo.link }}" title="{{ $logo.name }}">{{ end }}
-        <img src="{{ $img.RelPermalink }}" alt="{{ $logo.name }}" decoding="async"{{ with $logo.height }} style="--logo-h: {{ . }}px"{{ end }}{{ if ne .MediaType.SubType "svg" }} class="raster"{{ end }}>
+        <img src="{{ $img.RelPermalink }}" alt="{{ $logo.name }}" decoding="async"
+          {{- with $logo.height }} style="--logo-h: {{ . }}px"{{ end }}
+          {{- if $raster }} class="raster"{{ end }}>
         {{- if $logo.link }}</a>{{ end }}
       </li>
       {{- end }}

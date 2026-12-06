@@ -38,8 +38,7 @@ The file name becomes the page address, and the title is pre-filled from it (edi
 |---|---|
 | Home page intro and video clips | `content/_index.md` (clips: the `videos` list at the top) |
 | Opportunities box on the home page | `content/opportunities/index.md` |
-| Photo collage | `content/about.md` |
-| About page bio, logos (beside the title) and CV link | `content/about.md` (logos: the `logos` list at the top, files in `assets/images/logos/`; CV: put the PDF in `static/files/` named as in `cv:`) |
+| About page bio, photo collage, logos and CV link | `content/about.md` (logos: the `logos` list at the top; CV: put the PDF in `static/files/` named as in `cv:`) |
 | Research overview and topics | `content/research/_index.md` (topics: the `topics` list at the top) |
 | Research projects | one file per project in `content/research/` (see "Research page" below) |
 | Teaching page | `content/teaching.md` |
@@ -49,7 +48,6 @@ The file name becomes the page address, and the title is pre-filled from it (edi
 | Number of news items on the home page | `hugo.toml` → `homeNewsCount` |
 
 **Sidebar icons:** each `[[params.social]]` entry has a `name` (shown on hover), a `url` and an `icon`, which is the name of a file in `assets/icons/` without `.svg`. To add a new icon, drop an SVG into that folder (e.g. from [Font Awesome](https://fontawesome.com/search?ic=free)).
-
 
 ## Research page
 
@@ -63,6 +61,7 @@ The Research page has three parts, top to bottom:
 
 - **Images:** put them in `assets/images/` and use `![description](/images/name.jpg)` in any page. Large photos are resized and compressed automatically.
 - **Spare photos:** `assets/images/spare-photos/` holds photos that aren't used on the site yet (e.g. for news items). Use them as `/images/spare-photos/name.jpg`. (`.heic` files can't be shown on the web; convert them to `.jpg` first.)
+- **Logos (About page):** put the file in `assets/images/logos/` and add it to the `logos` list in `content/about.md`. Logos are shown 40 px tall; if one looks too big or too small, add `height:` (in pixels). If an image has a wide white border, add `crop:` (e.g. `"596x210"`) to trim it.
 - **Files (PDFs etc.):** put them in `static/files/`. They appear at `/files/name.pdf`.
 - **Home page clips:** put video files (`.mp4`) in `static/videos/` and add the file names to the `videos` list in `content/_index.md`. Keep clips short and small (ideally under ~10 MB).
 

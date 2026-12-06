@@ -309,10 +309,10 @@ a.card-title:hover { text-decoration: underline; }
 .title-row h1 { margin: 0; }
 .logo-row { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; }
 /* Each logo sits in the same-sized box in both themes; only the box colour changes. */
-.logo-row li { margin: 0; line-height: 0; height: 52px; padding: 0 10px; display: flex; align-items: center; border-radius: 6px; }
+.logo-row li { margin: 0; line-height: 0; height: 52px; padding: 0 10px; display: flex; align-items: center; }
 .logo-row a { display: block; transition: transform 0.2s; }
 .logo-row a:hover { transform: translateY(-2px); }
-.logo-row img { height: var(--logo-h, 40px); width: auto; object-fit: contain; }
+.logo-row img { height: var(--logo-h, 40px); width: auto; object-fit: contain; margin: 0; border-radius: 0; }
 .logo-row img.raster { mix-blend-mode: multiply; filter: brightness(1.08) contrast(1.05); }  /* hides white image backgrounds */
 :root[data-theme=dark] .logo-row li { background: #fff; }
 :root[data-theme=dark] .logo-row img.raster { mix-blend-mode: normal; filter: none; }
