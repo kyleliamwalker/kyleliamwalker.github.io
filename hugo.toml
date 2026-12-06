@@ -8,10 +8,11 @@ enableRobotsTXT = true
 disableKinds = ["taxonomy", "term"]   # no tags/categories pages
 
 [params]
-  description = "Kyle L. Walker, Lecturer at the University of Liverpool, working on marine and soft robotics."
+  description = "Kyle L. Walker, Lecturer in Electromechanical Engineering in the Department of Mechanical and Aerospace Engineering at the University of Liverpool, working on marine and soft robotics."
   # Sidebar profile
   name = "Kyle L. Walker"
-  role = "Lecturer"
+  role = "Lecturer in Electromechanical Engineering"
+  department = "Department of Mechanical and Aerospace Engineering"
   employer = "University of Liverpool"
   location = "Liverpool, UK"
   avatar = "images/Headshot-Prof-cropped.png"   # file lives in assets/images/

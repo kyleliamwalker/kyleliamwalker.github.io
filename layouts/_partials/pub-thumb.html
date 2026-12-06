@@ -1,0 +1,12 @@
+{{- /* Figure thumbnail for a publication, from the `image` field (a file in assets/).
+       Without one, a neutral placeholder is shown. */ -}}
+{{- $img := "" }}
+{{- with .Params.image }}{{ $img = resources.Get . }}{{ end }}
+<a class="pub-thumb" href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true">
+  {{- if $img }}
+    {{- $t := $img.Process "resize 480x webp q80" }}
+    <img src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="" loading="lazy" decoding="async">
+  {{- else }}
+    <span class="pub-thumb-placeholder">{{ partial "icon.html" "file" }}</span>
+  {{- end }}
+</a>

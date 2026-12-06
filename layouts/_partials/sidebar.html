@@ -5,7 +5,7 @@
   {{- end }}
   <div class="profile-text">
     <p class="profile-name">{{ site.Params.name }}</p>
-    <p class="profile-role">{{ site.Params.role }}<br>{{ site.Params.employer }}</p>
+    <p class="profile-role"><span>{{ site.Params.role }}</span>{{ with site.Params.department }}<span>{{ . }}</span>{{ end }}<span>{{ site.Params.employer }}</span></p>
     <p class="profile-location">{{ site.Params.location }}</p>
   </div>
   <div class="profile-contact">

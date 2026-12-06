@@ -38,7 +38,7 @@ The file name becomes the page address, and the title is pre-filled from it (edi
 | About page bio | `content/about.md` |
 | Research page | `content/research.md` |
 | Teaching page | `content/teaching.md` |
-| Name, role, affiliation, location, photo | `hugo.toml` → `[params]` |
+| Name, role, department, affiliation, location, photo | `hugo.toml` → `[params]` |
 | Email and icon links in the sidebar | `hugo.toml` → `email` and `[[params.social]]` |
 | Top menu | `hugo.toml` → `[menus]` |
 | Number of news items on the home page | `hugo.toml` → `homeNewsCount` |

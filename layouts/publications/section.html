@@ -7,12 +7,18 @@
   <ol class="pub-list">
     {{- range .Pages }}
     <li class="pub">
-      <a class="pub-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
-      <div class="pub-meta">
-        {{ partial "authors.html" . }}
-        {{- with .Params.venue }}<br><em>{{ . }}</em>{{ end }}
+      {{ partial "pub-thumb.html" . }}
+      <div class="pub-body">
+        <a class="pub-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
+        <div class="pub-meta">
+          {{ partial "authors.html" . }}
+          {{- with .Params.venue }}<br><em>{{ . }}</em>{{ end }}
+        </div>
+        <div class="pub-links">
+          {{- with .Params.link }}<a class="pill" href="{{ . }}">Paper</a>{{ end }}
+          {{- with .Params.arxiv }}<a class="pill" href="{{ . }}">arXiv</a>{{ end }}
+        </div>
       </div>
-      {{- with .Params.link }}<a class="pill" href="{{ . }}">Paper</a>{{ end }}
     </li>
     {{- end }}
   </ol>

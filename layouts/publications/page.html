@@ -6,7 +6,16 @@
     {{ partial "authors.html" . }}
     {{- with .Params.venue }}<br><em>{{ . }}</em>, {{ end }}{{ $.Date.Format "2006" }}
   </p>
-  {{- with .Params.link }}<p><a class="pill" href="{{ . }}">Read the paper</a></p>{{ end }}
+  <p class="pub-links">
+    {{- with .Params.link }}<a class="pill" href="{{ . }}">Read the paper</a>{{ end }}
+    {{- with .Params.arxiv }}<a class="pill" href="{{ . }}">arXiv</a>{{ end }}
+  </p>
+  {{- with .Params.image }}{{ with resources.Get . }}
+    {{- $f := .Process "resize 1400x webp q82" }}
+  <figure class="pub-figure">
+    <img src="{{ $f.RelPermalink }}" width="{{ $f.Width }}" height="{{ $f.Height }}" alt="Figure from the paper">
+  </figure>
+  {{- end }}{{ end }}
   {{- with .Content }}
   <h2>Abstract</h2>
   {{ . }}
