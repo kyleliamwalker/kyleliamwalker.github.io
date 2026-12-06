@@ -6,16 +6,18 @@ aliases: ["/about.html"]
 # Logos shown beside the page title, in this order (oldest first). Files go in assets/images/logos/.
 logos:
   - name: "University of Strathclyde"
-    image: "images/logos/strathclyde.webp"
+    image: "images/logos/strathclyde.jpg"
+    crop: "596x210"  # trims the white margin (optional, width x height in pixels, centred)
     link: "https://www.strath.ac.uk/"
   - name: "University of Edinburgh"
     image: "images/logos/edinburgh.svg"
     link: "https://www.ed.ac.uk/"
   - name: "EPFL"
     image: "images/logos/epfl.svg"
+    height: 28  # optional: shown height in pixels (default 40)
     link: "https://www.epfl.ch/"
   - name: "University of Liverpool"
-    image: "images/logos/liverpool.webp"
+    image: "images/logos/liverpool.png"
     link: "https://www.liverpool.ac.uk/"
 
 # CV link shown under the bio. Put the PDF in static/files/ with this name;
