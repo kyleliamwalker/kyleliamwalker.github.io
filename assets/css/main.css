@@ -313,9 +313,14 @@ a.card-title:hover { text-decoration: underline; }
 .logo-row img.raster { filter: brightness(1.08) contrast(1.05); }  /* turns off-white image backgrounds pure white */
 .logo-row a { display: block; transition: transform 0.2s; }
 .logo-row a:hover { transform: translateY(-2px); }
-:root[data-theme=dark] .logo-row img { background: #f4f6f7; border-radius: 8px; padding: 4px; mix-blend-mode: normal; filter: none; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme=light]) .logo-row img { background: #f4f6f7; border-radius: 8px; padding: 4px; mix-blend-mode: normal; filter: none; } }
 @media (max-width: 560px) {
   .logo-row { gap: 0.75rem 1rem; }
   .logo-row img { max-height: 30px; }
+}
+/* Dark mode: put every logo on an identical light tile so they stay readable */
+:root[data-theme=dark] .logo-row li { display: flex; align-items: center; height: 52px; padding: 0 10px; background: #f4f6f7; border-radius: 6px; }
+:root[data-theme=dark] .logo-row img { mix-blend-mode: normal; filter: none; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme=light]) .logo-row li { display: flex; align-items: center; height: 52px; padding: 0 10px; background: #f4f6f7; border-radius: 6px; }
+  :root:not([data-theme=light]) .logo-row img { mix-blend-mode: normal; filter: none; }
 }
