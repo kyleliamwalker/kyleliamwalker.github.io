@@ -3,22 +3,34 @@ title: "About"
 layout: "about"
 aliases: ["/about.html"]
 
-# CV link shown under the career list. Put the PDF in static/files/ with this name;
+# Logos shown in a row under the bio. Files go in assets/images/logos/.
+logos:
+  - name: "University of Liverpool"
+    image: "images/logos/liverpool.svg"
+    link: "https://www.liverpool.ac.uk/"
+  - name: "EPFL"
+    image: "images/logos/epfl.svg"
+    link: "https://www.epfl.ch/"
+  - name: "University of Edinburgh"
+    image: "images/logos/edinburgh.svg"
+    link: "https://www.ed.ac.uk/"
+  - name: "University of Strathclyde"
+    image: "images/logos/strathclyde.svg"
+    link: "https://www.strath.ac.uk/"
+
+# CV link shown under the logos. Put the PDF in static/files/ with this name;
 # the link only appears once the file exists.
 cv: "CV_KLW.pdf"
-
-# Career, newest first: one line each.
-career:
-  - "Lecturer, University of Liverpool (2026–)"
-  - "Postdoctoral Researcher, EPFL (2024–2026)"
-  - "Ph.D. Robotics, University of Edinburgh (2019–2023)"
-  - "M.Eng. Electrical and Mechanical Engineering, University of Strathclyde (2014–2019)"
 ---
 
-**I'm Kyle, a Lecturer in Electromechanical Engineering at the [University of Liverpool](https://www.liverpool.ac.uk/).** Previously, I was a Postdoctoral Researcher in the [CREATE Lab](https://www.epfl.ch/labs/create/) at EPFL, where I focused on developing soft robotic systems applicable for industrial settings.
+**I'm Kyle, a Lecturer in Electromechanical Engineering at the [University of Liverpool](https://www.liverpool.ac.uk/)**, where I joined the Department of Mechanical and Aerospace Engineering in November 2026 and am setting up a new group on robots for challenging environments.
 
-I hold a Ph.D. in Marine and Soft Robotics from the University of Edinburgh (Sept. 2023), where I worked on predictive disturbance rejection for underwater vehicles and soft manipulators using model-based methods. I also spent time at TU Delft (Netherlands) and Tohoku University (Japan) through research stays as part of this project.
+Before Liverpool, I was a Postdoctoral Researcher in the [CREATE Lab](https://www.epfl.ch/labs/create/) at EPFL, Switzerland, working with Josie Hughes on soft-rigid manipulators, morphing robots and bio-inspired swimmers.
 
-Before that, I completed an MEng in Electrical and Mechanical Engineering at the University of Strathclyde and worked part-time for a MedTech start-up, [Bioliberty](https://bioliberty.co.uk/), developing assistive and rehabilitative robotics. I was also a Robotics Engineer at [The National Robotarium](https://thenationalrobotarium.com), the UK's centre for Robotics and Artificial Intelligence.
+I did my Ph.D. in marine and soft robotics at the University of Edinburgh (2019–2023), developing predictive control methods that help underwater robots cope with waves. Along the way, I spent research visits at TU Delft in the Netherlands and Tohoku University in Japan.
+
+I studied Electrical and Mechanical Engineering (M.Eng.) at the University of Strathclyde, including a year abroad at HKUST in Hong Kong.
+
+Alongside academia, I've worked in industry: as a Robotics Engineer at [The National Robotarium](https://thenationalrobotarium.com), the UK's centre for robotics and AI, as Lead Electronic Design Engineer at the MedTech start-up [Bioliberty](https://bioliberty.co.uk/), developing assistive and rehabilitation robotics, and as an intern designing electronics at MBDA.
 
 ![A collage of photos from conferences, labs and fieldwork](/images/website_photo_collage.png)

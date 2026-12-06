@@ -39,7 +39,7 @@ The file name becomes the page address, and the title is pre-filled from it (edi
 | Home page intro and video clips | `content/_index.md` (clips: the `videos` list at the top) |
 | Opportunities box on the home page | `content/opportunities/index.md` |
 | Photo collage | `content/about.md` |
-| About page bio, career list and CV link | `content/about.md` (career: the `career` list at the top; CV: put the PDF in `static/files/` named as in `cv:`) |
+| About page bio, logos and CV link | `content/about.md` (logos: the `logos` list at the top, files in `assets/images/logos/`; CV: put the PDF in `static/files/` named as in `cv:`) |
 | Research overview and topics | `content/research/_index.md` (topics: the `topics` list at the top) |
 | Research projects | one file per project in `content/research/` (see "Research page" below) |
 | Teaching page | `content/teaching.md` |
