@@ -3,22 +3,22 @@ title: "About"
 layout: "about"
 aliases: ["/about.html"]
 
-# Logos shown in a row under the bio. Files go in assets/images/logos/.
+# Logos shown beside the page title, in this order (oldest first). Files go in assets/images/logos/.
 logos:
-  - name: "University of Liverpool"
-    image: "images/logos/liverpool.svg"
-    link: "https://www.liverpool.ac.uk/"
-  - name: "EPFL"
-    image: "images/logos/epfl.svg"
-    link: "https://www.epfl.ch/"
+  - name: "University of Strathclyde"
+    image: "images/logos/strathclyde.webp"
+    link: "https://www.strath.ac.uk/"
   - name: "University of Edinburgh"
     image: "images/logos/edinburgh.svg"
     link: "https://www.ed.ac.uk/"
-  - name: "University of Strathclyde"
-    image: "images/logos/strathclyde.svg"
-    link: "https://www.strath.ac.uk/"
+  - name: "EPFL"
+    image: "images/logos/epfl.svg"
+    link: "https://www.epfl.ch/"
+  - name: "University of Liverpool"
+    image: "images/logos/liverpool.svg"
+    link: "https://www.liverpool.ac.uk/"
 
-# CV link shown under the logos. Put the PDF in static/files/ with this name;
+# CV link shown under the bio. Put the PDF in static/files/ with this name;
 # the link only appears once the file exists.
 cv: "CV_KLW.pdf"
 ---

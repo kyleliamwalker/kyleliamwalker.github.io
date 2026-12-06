@@ -304,11 +304,13 @@ a.card-title:hover { text-decoration: underline; }
   to { opacity: 1; transform: none; }
 }
 
-/* ── About: logos under the bio ──────────────────────────── */
-.logo-row { list-style: none; margin: 1.75rem 0 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-around; gap: 1.25rem 2rem; }
-.logo-row li { line-height: 0; }
-.logo-row img { height: 60px; width: auto; max-width: 120px; object-fit: contain; }
-:root[data-theme=dark] .logo-row img { background: #f4f6f7; border-radius: 10px; padding: 6px; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme=light]) .logo-row img { background: #f4f6f7; border-radius: 10px; padding: 6px; } }
+/* ── About: logos beside the page title ─────────────────── */
+.title-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 1.5rem; margin-bottom: 1rem; }
+.title-row h1 { margin: 0; }
+.logo-row { list-style: none; margin: 0; padding: 0; display: flex; align-items: center; gap: 1.1rem; }
+.logo-row li { line-height: 0; margin: 0; }
+.logo-row img { height: 42px; width: auto; max-width: 92px; object-fit: contain; }
 .logo-row a { display: block; opacity: 0.9; transition: opacity 0.2s, transform 0.2s; }
 .logo-row a:hover { opacity: 1; transform: translateY(-2px); }
+:root[data-theme=dark] .logo-row img { background: #f4f6f7; border-radius: 8px; padding: 4px; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme=light]) .logo-row img { background: #f4f6f7; border-radius: 8px; padding: 4px; } }
