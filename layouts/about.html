@@ -9,10 +9,10 @@
       {{- $logo := . }}
       {{- with resources.Get .image }}
       {{- $img := . }}
-      {{- if eq .MediaType.SubType "svg" }}{{ $img = . | minify }}{{ else }}{{ $img = .Process "resize x120 webp q85" }}{{ end }}
+      {{- if eq .MediaType.SubType "svg" }}{{ $img = . | minify }}{{ else }}{{ $img = .Process "resize x192 webp q85" }}{{ end }}
       <li>
         {{- if $logo.link }}<a href="{{ $logo.link }}" title="{{ $logo.name }}">{{ end }}
-        <img src="{{ $img.RelPermalink }}" alt="{{ $logo.name }}" decoding="async">
+        <img src="{{ $img.RelPermalink }}" alt="{{ $logo.name }}" decoding="async"{{ if ne .MediaType.SubType "svg" }} class="raster"{{ end }}>
         {{- if $logo.link }}</a>{{ end }}
       </li>
       {{- end }}

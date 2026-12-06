@@ -15,7 +15,7 @@ logos:
     image: "images/logos/epfl.svg"
     link: "https://www.epfl.ch/"
   - name: "University of Liverpool"
-    image: "images/logos/liverpool.svg"
+    image: "images/logos/liverpool.webp"
     link: "https://www.liverpool.ac.uk/"
 
 # CV link shown under the bio. Put the PDF in static/files/ with this name;

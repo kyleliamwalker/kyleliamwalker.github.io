@@ -307,10 +307,11 @@ a.card-title:hover { text-decoration: underline; }
 /* ── About: logos beside the page title ─────────────────── */
 .title-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 1.5rem; margin-bottom: 1rem; }
 .title-row h1 { margin: 0; }
-.logo-row { list-style: none; margin: 0; padding: 0; display: flex; align-items: center; gap: 1.1rem; }
+.logo-row { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem; }
 .logo-row li { line-height: 0; margin: 0; }
-.logo-row img { height: 42px; width: auto; max-width: 92px; object-fit: contain; }
-.logo-row a { display: block; opacity: 0.9; transition: opacity 0.2s, transform 0.2s; }
-.logo-row a:hover { opacity: 1; transform: translateY(-2px); }
-:root[data-theme=dark] .logo-row img { background: #f4f6f7; border-radius: 8px; padding: 4px; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme=light]) .logo-row img { background: #f4f6f7; border-radius: 8px; padding: 4px; } }
+.logo-row img { height: 64px; width: auto; max-width: 140px; object-fit: contain; mix-blend-mode: multiply; }  /* hides white image backgrounds */
+.logo-row img.raster { filter: brightness(1.08) contrast(1.05); }  /* turns off-white image backgrounds pure white */
+.logo-row a { display: block; transition: transform 0.2s; }
+.logo-row a:hover { transform: translateY(-2px); }
+:root[data-theme=dark] .logo-row img { background: #f4f6f7; border-radius: 8px; padding: 4px; mix-blend-mode: normal; filter: none; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme=light]) .logo-row img { background: #f4f6f7; border-radius: 8px; padding: 4px; mix-blend-mode: normal; filter: none; } }
