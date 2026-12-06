@@ -307,20 +307,21 @@ a.card-title:hover { text-decoration: underline; }
 /* ── About: logos beside the page title ─────────────────── */
 .title-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 1.5rem; margin-bottom: 1rem; }
 .title-row h1 { margin: 0; }
-.logo-row { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.4rem; }
-.logo-row li { line-height: 0; margin: 0; }
-.logo-row img { height: 40px; width: auto; object-fit: contain; mix-blend-mode: multiply; }  /* hides white image backgrounds */
-.logo-row img.raster { filter: brightness(1.08) contrast(1.05); }  /* turns off-white image backgrounds pure white */
+.logo-row { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; }
+/* Each logo sits in the same-sized box in both themes; only the box colour changes. */
+.logo-row li { margin: 0; line-height: 0; height: 52px; padding: 0 10px; display: flex; align-items: center; border-radius: 6px; }
 .logo-row a { display: block; transition: transform 0.2s; }
 .logo-row a:hover { transform: translateY(-2px); }
-@media (max-width: 560px) {
-  .logo-row { gap: 0.75rem 1rem; }
-  .logo-row img { max-height: 30px; }
-}
-/* Dark mode: put every logo on an identical light tile so they stay readable */
-:root[data-theme=dark] .logo-row li { display: flex; align-items: center; height: 52px; padding: 0 10px; background: #f4f6f7; border-radius: 6px; }
-:root[data-theme=dark] .logo-row img { mix-blend-mode: normal; filter: none; }
+.logo-row img { height: var(--logo-h, 40px); width: auto; object-fit: contain; }
+.logo-row img.raster { mix-blend-mode: multiply; filter: brightness(1.08) contrast(1.05); }  /* hides white image backgrounds */
+:root[data-theme=dark] .logo-row li { background: #fff; }
+:root[data-theme=dark] .logo-row img.raster { mix-blend-mode: normal; filter: none; }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme=light]) .logo-row li { display: flex; align-items: center; height: 52px; padding: 0 10px; background: #f4f6f7; border-radius: 6px; }
-  :root:not([data-theme=light]) .logo-row img { mix-blend-mode: normal; filter: none; }
+  :root:not([data-theme=light]) .logo-row li { background: #fff; }
+  :root:not([data-theme=light]) .logo-row img.raster { mix-blend-mode: normal; filter: none; }
+}
+@media (max-width: 560px) {
+  .logo-row { gap: 0.4rem; }
+  .logo-row li { height: 40px; padding: 0 6px; }
+  .logo-row img { height: calc(var(--logo-h, 40px) * 0.7); }
 }
