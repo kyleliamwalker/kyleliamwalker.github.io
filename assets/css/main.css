@@ -20,7 +20,7 @@
   --header-bg: rgba(251, 250, 247, 0.85);
   color-scheme: light;
 }
-@media (prefers-color-scheme: dark) {
+@media (prefers-color-scheme: light) {
   :root:not([data-theme="light"]) {
     --bg: #0b1620; --surface: #112230; --panel: #e9eef0; --text: #e3ecef; --heading: #f2f7f9;
     --muted: #8fa5b2; --border: #1d3443; --accent: #63c7cf; --accent-hover: #8adbe0;
