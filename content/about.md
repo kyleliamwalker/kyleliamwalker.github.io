@@ -25,14 +25,14 @@ logos:
 cv: "CV_KLW.pdf"
 ---
 
-**I'm Kyle, a Lecturer in Electromechanical Engineering at the [University of Liverpool](https://www.liverpool.ac.uk/)**, where I joined the Department of Mechanical and Aerospace Engineering in November 2026 and am setting up a new group on robots for challenging environments.
+**I'm Kyle, a Lecturer in Electromechanical Engineering at the [University of Liverpool](https://www.liverpool.ac.uk/)**, where I joined the Department of Mechanical and Aerospace Engineering in November 2026 and am setting up a new group, developing robots for challenging environments.
 
-Before Liverpool, I was a Postdoctoral Researcher in the [CREATE Lab](https://www.epfl.ch/labs/create/) at EPFL, Switzerland, working with Josie Hughes on soft-rigid manipulators, morphing robots and bio-inspired swimmers.
+Before Liverpool, I was a Postdoctoral Researcher in the [CREATE Lab](https://www.epfl.ch/labs/create/) at EPFL, Switzerland, working on projects including continuum and soft-rigid manipulators, morphing robots and bio-inspired designs.
 
-I did my Ph.D. in marine and soft robotics at the University of Edinburgh (2019–2023), developing predictive control methods that help underwater robots cope with waves. Along the way, I spent research visits at TU Delft in the Netherlands and Tohoku University in Japan.
+I did my Ph.D. in at the University of Edinburgh (2019–2023), developing predictive control methods to help underwater robots operate under large wave disturbances. Along the way, I spent time at TU Delft (Netherlands) and Tohoku University (Japan) through research visits.
 
 I studied Electrical and Mechanical Engineering (M.Eng.) at the University of Strathclyde, including a year abroad at HKUST in Hong Kong.
 
-Alongside academia, I've worked in industry: as a Robotics Engineer at [The National Robotarium](https://thenationalrobotarium.com), the UK's centre for robotics and AI, as Lead Electronic Design Engineer at the MedTech start-up [Bioliberty](https://bioliberty.co.uk/), developing assistive and rehabilitation robotics, and as an intern designing electronics at MBDA.
+Alongside academia, I've spent time working closer with industry, first as a Robotics Engineer at [The National Robotarium](https://thenationalrobotarium.com) and then as Lead Electronic Design Engineer at [Bioliberty](https://bioliberty.co.uk/), developing assistive and rehabilitation robotics.
 
 ![A collage of photos from conferences, labs and fieldwork](/images/website_photo_collage.png)
