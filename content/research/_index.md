@@ -1,6 +1,8 @@
 ---
 title: "Research"
 
+#rethinking how robots are designed, controlled and interact with the world around them.
+
 # Research topics, shown as alternating rows under the overview. For each one:
 #   title:        the topic heading
 #   image:        a file in assets/ (optional; a placeholder is shown if empty)
