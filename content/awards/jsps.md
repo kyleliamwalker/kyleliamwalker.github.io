@@ -1,7 +1,7 @@
 ---
-title: "JSPS Summer Fellowship ✈️"
-summary: "Research visit to Tohoku University, working under the supervision of Dr. Kenjiro Tadakuma."
-weight: 1
+title: "JSPS Summer Program Fellowship"
+summary: "~£5k · research visit to Tohoku University, Japan"
+date: 2022-09-01  # only the year is shown
 aliases: ["/portfolio/1_jsps/"]
 ---
 

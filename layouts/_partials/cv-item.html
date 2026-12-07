@@ -1,0 +1,12 @@
+{{- /* One compact row (year · title · detail) for the awards and workshops lists.
+       Title links to .Params.link if set, else to its own page if it has a write-up. */ -}}
+<li class="news-item">
+  <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006" }}</time>
+  <span class="news-title">
+    {{- if .Params.link }}<a href="{{ .Params.link }}">{{ .Title }}</a>
+    {{- else if .Content }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>
+    {{- else }}{{ .Title }}{{ end -}}
+  </span>
+  {{- with .Params.summary }}<span class="muted">{{ . }}</span>
+  {{- else }}{{ with .Params.venue }}<span class="muted">{{ . }}{{ with $.Params.location }} · {{ . }}{{ end }}</span>{{ end }}{{ end }}
+</li>

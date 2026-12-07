@@ -1,7 +1,7 @@
 ---
-title: "Saltire Scotland Travel Fellowship ✈️"
-summary: "Research visit to TU Delft, working under the supervision of Dr. Cosimo Della Santina."
-weight: 2
+title: "Saltire Scotland Emerging Researcher Travel Grant (SUPA)"
+summary: "~£5k · research visit to TU Delft, the Netherlands"
+date: 2022-03-01  # only the year is shown
 aliases: ["/portfolio/2_saltire/"]
 ---
 

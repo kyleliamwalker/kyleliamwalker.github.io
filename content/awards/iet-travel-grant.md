@@ -1,7 +1,7 @@
 ---
-title: "IET Travel Grant 2022 ✈️"
-summary: "Grant to facilitate travel to a conference or event relevant to the applicant's background."
-weight: 4
+title: "IET Travel Grant"
+summary: "£1k · attendance at IROS 2022, Kyoto"
+date: 2022-10-01  # only the year is shown
 aliases: ["/portfolio/4_iet_travel_grant/"]
 ---
 

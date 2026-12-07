@@ -1,7 +1,7 @@
 ---
-title: "IET Postgraduate Award 2021 🏆"
-summary: "Awards designed to recognise excellence in research being conducted by postgraduate students across the UK."
-weight: 3
+title: "IET Postgraduate Award"
+summary: "£2.5k · one of three awarded each year for excellence in engineering research"
+date: 2021-11-01  # only the year is shown
 aliases: ["/portfolio/3_iet_pg_award/"]
 ---
 

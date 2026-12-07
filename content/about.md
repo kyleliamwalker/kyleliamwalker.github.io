@@ -29,7 +29,7 @@ cv: "CV_KLW.pdf"
 
 Before Liverpool, I was a Postdoctoral Researcher in the [CREATE Lab](https://www.epfl.ch/labs/create/) at EPFL, Switzerland, working on projects including continuum and soft-rigid manipulators, morphing robots and bio-inspired designs.
 
-I did my Ph.D. in at the University of Edinburgh (2019–2023), developing predictive control methods to help underwater robots operate under large wave disturbances. Along the way, I spent time at TU Delft (Netherlands) and Tohoku University (Japan) through research visits.
+I did my Ph.D. at the University of Edinburgh (2019–2023), developing predictive control methods to help underwater robots operate under large wave disturbances. Along the way, I spent time at TU Delft (Netherlands) and Tohoku University (Japan) through research visits.
 
 I studied Electrical and Mechanical Engineering (M.Eng.) at the University of Strathclyde, including a year abroad at HKUST in Hong Kong.
 

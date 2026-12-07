@@ -1,7 +1,7 @@
 ---
 title: "{{ replace .File.ContentBaseName "-" " " | title }}"
-summary: ""  # one line, shown in the list on the About page
-weight: 1  # order in the list: 1 = top (renumber the others if needed)
+date: {{ time.Now.Format "2006-01-02" }}  # only the year is shown; newest first
+summary: ""  # one line, e.g. "£1k · attendance at IROS 2022, Kyoto"
 ---
 
-Optional longer description, shown on the award's own page.
+Optional longer description. If you write one, the title links to its own page.

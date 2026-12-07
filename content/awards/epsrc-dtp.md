@@ -1,7 +1,7 @@
 ---
-title: "Doctoral Training Partnership (DTP) Scholarship (UKRI EPSRC) 🎊"
-summary: "Scholarship for undertaking Doctoral Training at The University of Edinburgh, awarded by review of a submitted proposal."
-weight: 5
+title: "Doctoral Training Partnership Scholarship (UKRI EPSRC)"
+summary: "Full Ph.D. funding: tuition fees, stipend and consumables"
+date: 2019-09-01  # only the year is shown
 aliases: ["/portfolio/5_dtp/"]
 ---
 

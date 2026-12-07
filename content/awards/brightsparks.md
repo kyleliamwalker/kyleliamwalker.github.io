@@ -1,7 +1,7 @@
 ---
-title: "Electronics Weekly Brightsparks 🏆"
-summary: "An award aimed at recognised early career individuals across all sectors who possess potential to be leaders in the future."
-weight: 6
+title: "Electronics Weekly BrightSparks"
+summary: "Recognising talented young engineers in the UK"
+date: 2020-11-01  # only the year is shown
 aliases: ["/portfolio/6_brightsparks/"]
 ---
 
