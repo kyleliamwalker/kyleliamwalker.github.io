@@ -9,34 +9,27 @@ title: "Research"
 #   text:         a short paragraph (Markdown allowed)
 #   cta:          optional closing line (Markdown allowed)
 topics:
-  - title: "Control and autonomy in dynamic environments"
+  - title: "Intelligent control and autonomy in dynamic environments"
     image: "images/publications/oceans2023.png"
     text: >-
-      Waves, currents and turbulence push robots around in ways that are hard to model
-      and impossible to ignore. I develop controllers that **anticipate disturbances
-      rather than only reacting to them**, combining predictive control with physics-informed
-      and data-driven models, and flow and environmental sensing. The aim is robots that
-      stay precise and safe when the conditions around them are changing.
+      Operating in dynamic and unstructured environments requires robots to adapt to changing conditions, including uncertain dynamics and complex environmental forces. The integration of environmental sensing, predictive modelling and intelligent control offers opportunities to understand and exploit robot–environment dynamics, enabling new levels of autonomy and robustness in challenging environments.
 
-  - title: "Dexterous manipulation with compliant bodies"
+  - title: "Adaptive manipulation and physical interaction"
     image: "images/publications/icra2024.png"
     text: >-
-      Many subsea and offshore tasks, such as turning valves, grasping objects and assembling
-      parts, need robots to make contact with the world while being disturbed. I work on
-      continuum and soft manipulators whose **bodies share the control problem**, using
-      compliance and morphology to absorb uncertainty, and on the models and controllers
-      that make them precise.
+      Conventional robotic manipulation often relies on rigid structures and carefully controlled interactions. In complex and unstructured environments, these requirements significantly restrict operation. By exploiting the physical properties of robotic systems and their surroundings, robots can adapt to uncertain contact conditions and accomplish increasingly complex physical tasks.
 
-  - title: "Cooperative and reconfigurable robot teams"
+  - title: "Co-operative and reconfigurable robotic systems"
     image: ""
     text: >-
-      Building and maintaining offshore infrastructure is too large a job for any single robot.
-      I am starting new work on **teams of robots that cooperate and reconfigure** to suit the
-      task, across subsea, surface and aerial domains, with applications in offshore
-      construction, renewable energy and environmental monitoring.
+      The capabilities of individual robots are fundamentally limited by their physical architecture and predefined functionality. Co-operation and reconfiguration can overcome these limitations, enabling systems to dynamically combine and adapt their capabilities, sharing functionality to accomplish complex tasks an individual unit cannot. This presents new possibilities for versatile robotic systems operating in challenging environments.
     cta: "New projects are starting in this area: [get in touch](/#opportunities) if you are interested."
 ---
 
-I'm interested in robots that keep working in the harshest places we send them, from turbulent seas to polar regions. Rather than fighting the environment, I look for ways to work with it, through controllers that anticipate disturbances and bodies whose compliance does part of the work. My long-term goal is teams of robots that can manipulate, assemble and maintain structures offshore.
+How can robots adapt their behaviour and physical structure to accomplish increasingly complex tasks in challenging and uncertain environments?
 
-See all of my publications on [Google Scholar](https://scholar.google.co.uk/citations?user=cZDL820AAAAJ&hl=en).
+This is the question my research aims to answer through the development of intelligent and adaptive robotic systems that can exploit physical interactions with their surroundings. Rather than treating environmental interactions and physical contact as challenges to overcome, I see these as opportunities to enhance robotic capabilities. Marine and underwater environments provide a particularly compelling setting for this research, where complex hydrodynamics and limited accessibility challenge conventional approaches.
+
+This vision is underpinned by three interconnected research themes:
+
+<!-- See all of my publications on [Google Scholar](https://scholar.google.co.uk/citations?user=cZDL820AAAAJ&hl=en). -->

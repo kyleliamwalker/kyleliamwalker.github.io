@@ -28,12 +28,16 @@
 
 {{- with .Pages.ByWeight }}
 <section class="projects">
-  <h2>Projects &amp; highlights</h2>
+  <h2>Selected research projects</h2>
   <ul class="project-grid">
+    {{- /* Short venue names for the "Papers" line, keyed by the publication file name
+           without its year (e.g. "ral2021" -> "ral"). Anything not listed is shown in capitals. */}}
+    {{- $short := dict
+          "ral" "RA-L" "robosoft" "RoboSoft" "tmech" "T-MECH" "oceaneng" "Ocean Eng."
+          "scirobotics" "Sci. Robot." "npjrobotics" "npj Robot." "data" "Data" }}
     {{- range . }}
-    {{- $linked := .Content }}
     <li class="project-card">
-      {{- if $linked }}<a class="project-link" href="{{ .RelPermalink }}">{{ else }}<div class="project-link">{{ end }}
+      <div class="project-link">
         <div class="project-image">
           {{- with .Params.image }}{{ with resources.Get . }}
             {{- $t := .Process "resize 640x webp q80" }}
@@ -45,9 +49,17 @@
         <div class="project-text">
           <h3>{{ .Title }}</h3>
           {{- with .Params.summary }}<p>{{ . }}</p>{{ end }}
-          {{- if $linked }}<span class="more">Read more →</span>{{ end }}
+          {{- with .Params.tags }}<ul class="project-tags">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
+          {{- with .Params.publications }}
+          <p class="project-papers">Papers:
+            {{- range $i, $id := . }}{{ with site.GetPage (printf "/publications/%s" $id) }}
+            {{- $key := replaceRE `\d+$` "" $id }}
+            {{- if $i }} ·{{ end }} <a href="{{ .RelPermalink }}" title="{{ .Title }}">{{ index $short $key | default (upper $key) }} {{ .Date.Format "2006" }}</a>
+            {{- end }}{{ end }}
+          </p>
+          {{- end }}
         </div>
-      {{- if $linked }}</a>{{ else }}</div>{{ end }}
+      </div>
     </li>
     {{- end }}
   </ul>

@@ -30,7 +30,7 @@ The file name becomes the page address, and the title is pre-filled from it (edi
 | **Publication** (`content/publications/`) | Publications page, grouped by year | `K. L. Walker` in `authors` is bolded automatically. Put the abstract below the `---`. |
 | **Award** (`content/awards/`) | About page, "Grants & Awards" | `weight` sets the order (1 = top). |
 | **Workshop** (`content/workshops/`) | About page, "Workshops organised" | `link` points the title at the workshop's website. |
-| **Research project** (`content/research/`) | Research page, "Projects & highlights" | `weight` sets the order; `publications` lists related papers by file name (e.g. `icra2024`), shown on the project page. |
+| **Research project** (`content/research/`) | Research page, "Selected research projects" | `weight` sets the order; `publications` lists related papers by file name (e.g. `icra2024`), shown in shorthand (e.g. "ICRA 2024") on the card; `tags` (optional) shows keyword chips. |
 
 ## Editing pages
 
@@ -55,7 +55,7 @@ The Research page has three parts, top to bottom:
 
 1. **Overview:** the text below the `---` in `content/research/_index.md`.
 2. **Research topics:** the `topics` list at the top of the same file. Each topic has a `title`, an `image` (shown as a small square; photos work best), a short `text` paragraph, and an optional closing `cta` line. Add, remove or reorder topics by editing the list.
-3. **Projects & highlights:** one file per project in `content/research/` (`hugo new content research/project-name.md`). `weight` sets the order. If the file has text below the `---`, its card links to a project page that also lists the papers named in `publications`; otherwise it's a card only. `coming-soon.md` is a placeholder card you can edit or delete.
+3. **Selected research projects:** one file per project in `content/research/` (`hugo new content research/project-name.md`). `weight` sets the order. Projects are cards only: the text below the `---` is kept for later but not shown, and `build: render: never` stops a separate page being built. Venue shorthands are set in `layouts/research/section.html`.
 
 ## Images and files
 
