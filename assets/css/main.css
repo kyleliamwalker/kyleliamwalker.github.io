@@ -219,7 +219,7 @@ a.card-title:hover { text-decoration: underline; }
 .about-section { margin-top: 3rem; }
 
 /* Research topics: alternating image / text rows */
-.topics { margin-top: 3rem; }
+.topics { margin-top: 1.5rem; }
 .topic { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 1.75rem; align-items: center; padding: 1.75rem 0; border-bottom: 1px solid var(--border); }
 .topic:last-child { border-bottom: 0; }
 .topic:nth-of-type(even) { grid-template-columns: minmax(0, 1fr) 210px; }
@@ -271,6 +271,7 @@ a.card-title:hover { text-decoration: underline; }
 .opportunities::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 4px; background: var(--accent); }
 .opportunities .prose p { margin: 0 0 0.8rem; }
 .opportunities > p:last-child { margin: 0.25rem 0 0; }
+.pill-row { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 
 /* ── Footer ──────────────────────────────────────────────── */
 .site-footer { color: var(--muted); font-size: 0.85rem; padding-bottom: 1.75rem; }

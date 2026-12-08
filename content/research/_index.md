@@ -17,19 +17,27 @@ topics:
   - title: "Adaptive manipulation and physical interaction"
     image: "images/publications/icra2024.png"
     text: >-
-      Conventional robotic manipulation often relies on rigid structures and carefully controlled interactions. In complex and unstructured environments, these requirements significantly restrict operation. By exploiting the physical properties of robotic systems and their surroundings, robots can adapt to uncertain contact conditions and accomplish increasingly complex physical tasks.
+      Conventional robotic manipulation often relies on rigid structures and carefully controlled interactions. In complex and unstructured environments, these requirements significantly restrict operation. Integrating adaptive structures and control offers opportunities to overcome these limitations. By exploiting the physical properties of robotic systems and their surroundings, robots can adapt to uncertain contact conditions and accomplish increasingly complex physical tasks.
 
   - title: "Co-operative and reconfigurable robotic systems"
     image: ""
     text: >-
       The capabilities of individual robots are fundamentally limited by their physical architecture and predefined functionality. Co-operation and reconfiguration can overcome these limitations, enabling systems to dynamically combine and adapt their capabilities, sharing functionality to accomplish complex tasks an individual unit cannot. This presents new possibilities for versatile robotic systems operating in challenging environments.
-    cta: "New projects are starting in this area: [get in touch](/#opportunities) if you are interested."
+    cta: "Emerging direction, new projects starting soon!"
+
+# "Work with me" box at the bottom of the page (Markdown allowed).
+# Buttons link to the homepage opportunities section and your email.
+work_with_me: >-
+  New projects are starting, particularly in co-operative and reconfigurable robotics.
+  If you are a prospective PhD student, postdoctoral researcher or collaborator with a
+  background in robotics, mechanical engineering, control, materials or fluid dynamics,
+  I would be happy to hear from you and help develop a project idea.
 ---
 
 How can robots adapt their behaviour and physical structure to accomplish increasingly complex tasks in challenging and uncertain environments?
 
 This is the question my research aims to answer through the development of intelligent and adaptive robotic systems that can exploit physical interactions with their surroundings. Rather than treating environmental interactions and physical contact as challenges to overcome, I see these as opportunities to enhance robotic capabilities. Marine and underwater environments provide a particularly compelling setting for this research, where complex hydrodynamics and limited accessibility challenge conventional approaches.
 
-This vision is underpinned by three interconnected research themes:
+This vision is underpinned by three interconnected themes:
 
 <!-- See all of my publications on [Google Scholar](https://scholar.google.co.uk/citations?user=cZDL820AAAAJ&hl=en). -->

@@ -33,6 +33,6 @@ I did my Ph.D. at the University of Edinburgh (2019–2023), developing predicti
 
 I studied Electrical and Mechanical Engineering (M.Eng.) at the University of Strathclyde, including a year abroad at HKUST in Hong Kong.
 
-Alongside academia, I've spent time working closer with industry, first as a Robotics Engineer at [The National Robotarium](https://thenationalrobotarium.com) and then as Lead Electronic Design Engineer at [Bioliberty](https://bioliberty.co.uk/), developing assistive and rehabilitation robotics.
+Alongside academia, I've spent time working closely with industry as a Robotics Engineer at [The National Robotarium](https://thenationalrobotarium.com) and as Lead Electronic Design Engineer at [Bioliberty](https://bioliberty.co.uk/).
 
 ![A collage of photos from conferences, labs and fieldwork](/images/website_photo_collage.png)

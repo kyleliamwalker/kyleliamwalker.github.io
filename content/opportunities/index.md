@@ -6,9 +6,7 @@ build:
   list: never
 ---
 
-I'm always keen to hear from motivated researchers interested in **marine robotics, soft robotics and robot control**.
-
-I'm happy to **support scholarship and fellowship applications**, including developing a project idea together or giving feedback on proposals.
+I'm always keen to hear from motivated students and researchers, and would be happy to **support scholarship and fellowship applications**, including developing a project idea together or giving feedback on proposals.
 
 **PhD students:** [scholarships at Liverpool](https://www.liverpool.ac.uk/study/fees-and-funding/scholarships-and-bursaries/postgraduate-researchers/) include the Duncan Norman Research Scholarship, University of Liverpool–China Scholarship Council (CSC) Awards and the Hong Kong Graduate Association & Tung Foundation Scholarships, alongside Commonwealth PhD Scholarships and other country-specific awards. Industry and self-funded applicants are also welcome to get in touch.
 
