@@ -48,10 +48,6 @@ disableKinds = ["taxonomy", "term"]   # no tags/categories pages
 # Top menu: order follows "weight".
 [menus]
   [[menus.main]]
-    name = "Home"
-    pageRef = "/"
-    weight = 1
-  [[menus.main]]
     name = "About"
     pageRef = "/about"
     weight = 2
@@ -67,6 +63,10 @@ disableKinds = ["taxonomy", "term"]   # no tags/categories pages
     name = "Teaching"
     pageRef = "/teaching"
     weight = 5
+  [[menus.main]]
+    name = "News"
+    pageRef = "/news"
+    weight = 6
 
 [markup.goldmark.renderer]
   unsafe = true   # allows raw HTML inside Markdown when needed

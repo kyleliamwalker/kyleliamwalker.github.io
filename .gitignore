@@ -1,3 +1,6 @@
 public/
 resources/_gen/
 .hugo_build.lock
+
+# Private copies of media (not published, not committed)
+archive/
