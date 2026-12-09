@@ -12,3 +12,4 @@ build:
 Underwater vehicles working near the surface, for example inspecting offshore wind turbines or wave energy devices, can be significantly affected by wave-induced disturbances. Conventional controllers fail to be effective in these scenarios, as they are typically reactive in nature after the vehicle has already been disturbed.
 
 This project combined a **deterministic sea wave predictor**, which forecasts wave disturbances at the vehicle location using measurements taken upstream. These are incorporated within a **nonlinear model predictive controller (NMPC)** to counteract disturbances before they arrive, substantially improving station keeping and trajectory tracking. The approach was developed and validated using wave tank experiments and simulation.
+

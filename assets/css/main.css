@@ -222,9 +222,9 @@ a.card-title:hover { text-decoration: underline; }
 
 /* Research topics: alternating image / text rows */
 .topics { margin-top: 1.5rem; }
-.topic { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 1.75rem; align-items: center; padding: 1.75rem 0; border-bottom: 1px solid var(--border); }
+.topic { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 1.75rem; align-items: center; padding: 1.75rem 0; border-bottom: 1px solid var(--border); }
 .topic:last-child { border-bottom: 0; }
-.topic:nth-of-type(even) { grid-template-columns: minmax(0, 1fr) 210px; }
+.topic:nth-of-type(even) { grid-template-columns: minmax(0, 1fr) 280px; }
 .topic:nth-of-type(even) .topic-media { order: 2; }
 .topic-media { display: grid; place-items: center; border-radius: 12px; overflow: hidden; background: var(--panel); border: 1px solid var(--border); }
 .topic-media img { display: block; width: 100%; height: auto; }
@@ -235,7 +235,7 @@ a.card-title:hover { text-decoration: underline; }
 .topic-cta { font-size: 0.95rem; font-style: italic; }
 @media (max-width: 760px) {
   .topic, .topic:nth-of-type(even) { grid-template-columns: 1fr; gap: 1rem; }
-  .topic-media { max-width: 260px; }
+  .topic-media { max-width: 320px; }
   .topic:nth-of-type(even) .topic-media { order: 0; }
 }
 
