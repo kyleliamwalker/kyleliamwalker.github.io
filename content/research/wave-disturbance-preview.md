@@ -2,7 +2,7 @@
 title: "Environment-Aware Control of Underwater Robots"
 summary: "Developing predictive control strategies that incorporate knowledge of environmental disturbances to improve robotic stability and precision in dynamic marine environments."
 tags: ["Predictive control", "Disturbance estimation", "Hydrodynamics"]
-image: "images/publications/oceans2023.png"
+image: "images/publications/ijrr2025.png"
 weight: 1
 publications: ["ijrr2024", "iros2023", "ral2021", "oceans2023", "oceans2020"]
 build:

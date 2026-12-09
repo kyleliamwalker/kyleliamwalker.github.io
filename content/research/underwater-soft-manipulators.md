@@ -1,8 +1,8 @@
 ---
 title: "Soft and Continuum Robots for Underwater Manipulation"
-summary: "Investigating how compliant robotic structures can enable reliable physical interactions in dynamic underwater environments."
+summary: "Investigating how compliant robotic structures can enable reliable physical interactions in dynamic underwater environments, through the design and control of a modular, variable-stiffness continuum arm for offshore intervention tasks."
 tags: ["Soft robotics", "Continuum manipulation"]
-image: "images/publications/icra2024.png"
+image: "images/publications/robosoft2025.png"
 weight: 2
 publications: ["robosoft2025", "icra2024", "robosoft2024"]
 build:

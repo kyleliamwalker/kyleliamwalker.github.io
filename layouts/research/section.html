@@ -9,7 +9,8 @@
   <article class="topic">
     <div class="topic-media">
       {{- with .image }}{{ with resources.Get . }}
-        {{- $t := .Process "resize 800x webp q80" }}
+        {{- /* Shrink large images only; never enlarge small ones (that blurs them). */}}
+        {{- $t := cond (gt .Width 600) (.Process "resize 600x webp q85") (.Process "webp q90") }}
         <img src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="" loading="lazy" decoding="async">
       {{- end }}{{ else }}
         <span class="pub-thumb-placeholder">{{ partial "icon.html" "file" }}</span>
@@ -37,9 +38,9 @@
     {{- range . }}
     <li class="project-card">
       <div class="project-link">
-        <div class="project-image">
+        <div class="project-image{{ if eq .Params.image_fit "cover" }} is-photo{{ end }}">
           {{- with .Params.image }}{{ with resources.Get . }}
-            {{- $t := .Process "resize 640x webp q80" }}
+            {{- $t := cond (gt .Width 800) (.Process "resize 800x webp q85") (.Process "webp q90") }}
             <img src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="" loading="lazy" decoding="async">
           {{- end }}{{ else }}
             <span class="pub-thumb-placeholder">{{ partial "icon.html" "file" }}</span>
@@ -50,12 +51,13 @@
           {{- with .Params.summary }}<p>{{ . }}</p>{{ end }}
           {{- with .Params.tags }}<ul class="project-tags">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
           {{- with .Params.publications }}
-          <p class="project-papers">Papers:
-            {{- range $i, $id := . }}{{ with site.GetPage (printf "/publications/%s" $id) }}
+          {{- $links := slice }}
+          {{- range $id := . }}{{ with site.GetPage (printf "/publications/%s" $id) }}
             {{- $key := replaceRE `\d+$` "" $id }}
-            {{- if $i }} ·{{ end }} <a href="{{ .RelPermalink }}" title="{{ .Title }}">{{ index $short $key | default (upper $key) }} {{ .Date.Format "2006" }}</a>
-            {{- end }}{{ end }}
-          </p>
+            {{- $links = $links | append (printf `<a href="%s" title="%s">%s %s</a>` .RelPermalink (.Title | htmlEscape) (index $short $key | default (upper $key)) (.Date.Format "2006")) }}
+          {{- end }}{{ end }}
+          {{- /* Separator sits after each link so a wrapped line never starts with "·" */}}
+          <p class="project-papers">Papers: {{ delimit $links "&nbsp;· " | safeHTML }}</p>
           {{- end }}
         </div>
       </div>
