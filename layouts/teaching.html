@@ -1,0 +1,23 @@
+{{ define "main" }}
+<article class="prose">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+</article>
+
+{{- /* Teaching sections (set in content/teaching.md): each has a heading and a list of
+       entries with `years`, `title` and an optional `detail` line. */}}
+{{- range .Params.sections }}
+<section class="about-section">
+  <h2>{{ .heading }}</h2>
+  <ul class="news-list">
+    {{- range .items }}
+    <li class="news-item">
+      <time>{{ .years }}</time>
+      <span class="news-title">{{ .title | markdownify }}</span>
+      {{- with .detail }}<span class="muted">{{ . | markdownify }}</span>{{ end }}
+    </li>
+    {{- end }}
+  </ul>
+</section>
+{{- end }}
+{{ end }}
