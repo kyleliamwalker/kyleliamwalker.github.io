@@ -195,6 +195,8 @@ strong { font-weight: 600; }
 .pub-links { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0; }
 .pub-figure { margin: 1.5rem 0; padding: 0.9rem; background: var(--panel); border-radius: 12px; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12); }
 .pub-figure img { margin: 0 auto; border-radius: 0; }
+/* Embedded videos (Hugo youtube shortcode): rounded to match images */
+.prose div:has(> iframe) { margin: 1.25rem 0; border-radius: 12px; overflow: hidden; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12); }
 @media (max-width: 560px) {
   .pub { grid-template-columns: 96px minmax(0, 1fr); gap: 0.9rem; }
 }

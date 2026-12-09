@@ -1,5 +1,5 @@
 ---
-title: "Successful Ph.D. Defence: Pass with Minor Corrections 🎉"
+title: "Successful PhD Defence: Pass with Minor Corrections 🎉"
 date: 2023-09-21
 venue: "University of Edinburgh"
 location: "Edinburgh, UK"

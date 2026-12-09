@@ -1,5 +1,5 @@
 ---
-title: "ICRA 2024 - Yokohama 🔧"
+title: "ICRA 2024 Workshop Accepted 🔧"
 date: 2023-12-23
 venue: "PACIFICO Yokohama"
 location: "Yokohama, Japan"
